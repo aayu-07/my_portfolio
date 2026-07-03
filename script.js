@@ -4,7 +4,7 @@ function toggleMenu(){
 }
 
 /* Typing Effect */
-const text = "AIML Engineer | Python Developer | Problem Solver";
+const text = "AI/ML Engineer | Python Developer | Building Intelligent Solutions with Machine Learning";
 let i = 0;
 
 function typingEffect(){
